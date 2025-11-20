@@ -120,7 +120,7 @@ def run_simulation(
                 f"Advection–diffusion (D={cfg.D}, vx={cfg.vx}, vy={cfg.vy}, "
                     f"dt={cfg.dt}, step={j})"
             )
-            plot_field(u, out_path=plot_path, title=title, title_flag=True)
+            plot_field(u, out_path=plot_path, title=title, title_flag=False)
 
 def main() -> None:
     args = parse_args()
