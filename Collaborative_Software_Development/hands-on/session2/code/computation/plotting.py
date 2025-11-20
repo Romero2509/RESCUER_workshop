@@ -10,6 +10,7 @@ def plot_field(
     u: np.ndarray,
     out_path: Optional[str | Path] = None,
     title: str = "Concentration field",
+    title_flag = True,
 ) -> None:
     """
     Plot a 2D field using imshow.
@@ -25,7 +26,7 @@ def plot_field(
     """
     fig, ax = plt.subplots(figsize=(5, 4))
     im = ax.imshow(u, origin="lower", cmap="viridis")
-    ax.set_title(title)
+    if title_flag: ax.set_title(title)
     fig.colorbar(im, ax=ax, label="Concentration")
 
     if out_path is None:
